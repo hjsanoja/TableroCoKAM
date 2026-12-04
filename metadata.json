@@ -1,0 +1,6 @@
+{
+  "name": "Centro Co-KAM · La Santé",
+  "description": "Plataforma de gestión, seguimiento de indicadores, programación y mapas de cuenta del modelo Co-KAM para La Santé Labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
